@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+data/raw_videos/
+data/test_videos/
+*.mp4
+*.mov
+*.avi
+*.webm
+report/
+data/output/
+data/dataset/

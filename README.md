@@ -1,0 +1,47 @@
+# Lifting and squat posture classification
+
+## Setup
+
+Python 3.10. ffmpeg must be on PATH.
+
+```
+pip install -r requirements.txt
+```
+
+This installs the CPU build of torch. For GPU, install the CUDA build after it. The experiments were run with torch 2.11.0+cu128.
+
+```
+pip install torch==2.11.0+cu128 --index-url https://download.pytorch.org/whl/cu128
+```
+
+## Run
+
+Run from the repo folder. The keypoints are in the repo, so you can start from step 2.
+
+```
+# 1. make the keypoints again (downloads the public videos)
+python scripts/p0_prepare_clips.py
+
+# 2. all cross-validation runs in the report -> results/<run>.json
+bash scripts/run_experiments.sh
+
+# 3. table and figures -> results/summary.md, results/figures/
+python scripts/p6_summary.py s0_mlp_raw_source_5seeds s6_gru_mirror_seq60
+
+# 4. final model -> checkpoints/final.pth
+python scripts/p5_cv.py --name final --feat norm_angle_vel --std --model gru --mirror --seq 60 --own train --final
+
+# 5. test -> results/test/test_final.json, results/figures/cm_test_final.png
+python scripts/p7_test.py --ckpt checkpoints/final.pth --name test_final
+
+# 6. demo: writes the prediction on the video, saved as data/output/<name>_pred.mp4
+python scripts/p4_predict.py --video <video file> --segments data/demo_segments.csv
+```
+
+The original videos are not in the repo. Step 1 only makes the keypoint files that are missing. It downloads the public videos listed in `data/sources.csv` and cuts them by `data/segments.csv`. My own recordings (`P1-*`) have no source video here, so their keypoint files cannot be made again. Do not delete them.
+
+The 1D-CNN runs (`s3_cnn_*`) give slightly different numbers on each GPU run. The other runs give the same result with the same seed.
+
+In step 6, `--segments` is the table of true labels per section. With it the true label is also written on the video, without it only the prediction. `--start` and `--end` (seconds) select a part of the video.
+
+The numbers of the provided code (`p2_create_dataset.py`, `p3_train_mlp.py`) in the report were measured with the 59 public clips only, before the `P1-*` keypoints were added.

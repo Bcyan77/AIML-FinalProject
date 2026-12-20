@@ -1,0 +1,95 @@
+clip,label,source,start,end,crop,view,note
+0CbRq92Zz3Y_1,no_lift,0CbRq92Zz3Y,0.5,21.0,,side,walk; slow motion after 21.5 left out
+8xw-5D8onqA_1,no_lift,8xw-5D8onqA,0.0,19.5,,front/side,stand then walk
+c_yOXufO5wg_3,no_lift,c_yOXufO5wg,25.0,50.0,,side,stand and walk between lifts
+raui_Kl1D68_1,no_lift,raui_Kl1D68,3.2,28.5,,side,gait demo with text labels
+HypJY1XWkWY_1,no_lift,HypJY1XWkWY,5.5,39.5,,side,gait demo
+HypJY1XWkWY_2,no_lift,HypJY1XWkWY,40.5,64.0,,side,gait demo
+ysvHuyES6SY_1,no_lift,ysvHuyES6SY,0.0,16.5,,side,treadmill walk
+ZzDLimwl0tM_1,no_lift,ZzDLimwl0tM,4.0,30.0,,front,stand and talk
+ne3yqtacn0M_1,no_lift,ne3yqtacn0M,20.0,60.0,,front,stand and talk
+C7PUgf5PdiI_1,good_squat,C7PUgf5PdiI,0.0,4.2,,side,
+8Xm-_K4iJNo_1,good_squat,8Xm-_K4iJNo,0.3,6.5,,side,arms forward
+Dwc1vhTyNEc_1,good_squat,Dwc1vhTyNEc,0.0,12.3,,side,arms forward
+LtQb7U5vcqE_1,good_squat,LtQb7U5vcqE,0.5,15.0,,side,outdoor
+P-yaD24bUE8_1,good_squat,P-yaD24bUE8,29.5,46.5,,side/front,camera cuts
+daDK0huWvfc_1,good_squat,daDK0huWvfc,0.0,12.0,,side,
+qnjs7CFdfyg_1,good_squat,qnjs7CFdfyg,0.0,11.0,,side,
+p5nE_Yahbto_1,good_squat,p5nE_Yahbto,61.0,80.0,,side,hands at chest
+p5nE_Yahbto_2,good_squat,p5nE_Yahbto,84.5,101.0,,side,hands at chest
+i-4KDnBhJ6Q_1,good_squat,i-4KDnBhJ6Q,0.0,9.2,,side,hands behind head
+MMu3FwSaa0I_g1,good_squat,MMu3FwSaa0I,15.5,20.6,,front/side,correct form after back rounding demo
+MMu3FwSaa0I_g2,good_squat,MMu3FwSaa0I,33.4,40.4,,front/side,correct form after knees back demo
+MMu3FwSaa0I_g3,good_squat,MMu3FwSaa0I,52.0,60.5,,front/side,correct form after heels up demo
+YTsoPi4gyWE_g1,good_squat,YTsoPi4gyWE,14.5,21.8,,oblique,proper form (from title and look)
+xqvCmoLULNY_1,good_squat,xqvCmoLULNY,36.5,43.5,,front,tutorial
+oWhcRUPWQHI_1,good_squat,oWhcRUPWQHI,0.0,11.3,,oblique,arms forward
+a_fb6Kz7FQg_1,good_squat,a_fb6Kz7FQg,0.8,3.6,,side,arms forward
+a_fb6Kz7FQg_2,good_squat,a_fb6Kz7FQg,26.5,30.3,,side,arms forward
+MMu3FwSaa0I_b1,bad_squat,MMu3FwSaa0I,9.0,14.8,,front/side,back rounds (subtitles)
+MMu3FwSaa0I_b2,bad_squat,MMu3FwSaa0I,27.5,33.2,,front/side,knees kept back (subtitles)
+MMu3FwSaa0I_b3,bad_squat,MMu3FwSaa0I,46.5,51.8,,front/side,heels lifted (subtitles)
+RMiUGntxiD4_1,bad_squat,RMiUGntxiD4,35.8,43.2,,side,leaning too forward demo
+ZEZjwQ6T8eI_1,bad_squat,ZEZjwQ6T8eI,5.5,13.5,,side,forward lean with arms hanging
+YTsoPi4gyWE_b1,bad_squat,YTsoPi4gyWE,30.5,40.8,,oblique,bad form (from title and look)
+GUKD0Ji21_g_1,bad_squat,GUKD0Ji21_g,72.0,92.5,,oblique,deliberate rounded back with bar on back
+FDEeZHB-Rvo_q1,squat_lift,FDEeZHB-Rvo,32.0,40.0,iw*2/3:ih:iw/3:0,side,split screen side panel
+FDEeZHB-Rvo_q2,squat_lift,FDEeZHB-Rvo,45.0,53.0,iw*2/3:ih:iw/3:0,side,split screen side panel
+FDEeZHB-Rvo_q3,squat_lift,FDEeZHB-Rvo,126.0,143.0,iw*2/3:ih:iw/3:0,side,split screen side panel
+PTFBQYxAi_U_1,squat_lift,PTFBQYxAi_U,57.0,83.0,,side,
+ZOIf8UU1fLo_1,squat_lift,ZOIf8UU1fLo,17.4,21.2,,side,
+c_yOXufO5wg_2,squat_lift,c_yOXufO5wg,52.0,73.0,,side,
+qL9A_EGaHUU_q1,squat_lift,qL9A_EGaHUU,35.0,45.5,,side,lift with your legs
+qL9A_EGaHUU_q2,squat_lift,qL9A_EGaHUU,51.5,57.5,,front,lift with your legs
+ZzDLimwl0tM_q1,squat_lift,ZzDLimwl0tM,101.0,112.0,,front,box
+901uQgfiuVk_1,squat_lift,901uQgfiuVk,261.0,272.0,,oblique,box from pallet
+901uQgfiuVk_2,squat_lift,901uQgfiuVk,284.0,326.0,,oblique,box from pallet with text
+jwaRUz2F7eY_1,squat_lift,jwaRUz2F7eY,17.0,21.5,,side,feet partly out of frame
+jwaRUz2F7eY_2,squat_lift,jwaRUz2F7eY,43.5,47.5,,side,feet partly out of frame
+ne3yqtacn0M_q1,squat_lift,ne3yqtacn0M,238.0,253.0,,oblique,grocery bag
+u2-EqQMOGmc_1,squat_lift,u2-EqQMOGmc,0.0,9.0,,front,bag
+FDEeZHB-Rvo_s1,stoop_lift,FDEeZHB-Rvo,3.0,10.0,iw*2/3:ih:iw/3:0,side,split screen side panel
+FDEeZHB-Rvo_s2,stoop_lift,FDEeZHB-Rvo,15.0,22.0,iw*2/3:ih:iw/3:0,side,split screen side panel
+N9_yevMQQ14_s1,stoop_lift,N9_yevMQQ14,0.5,14.0,iw*0.55:ih:0:0,side,instructor cropped out; mostly held
+XVpgU_Uanc4_1,stoop_lift,XVpgU_Uanc4,1.0,11.0,,side,toe touch no box
+c_yOXufO5wg_1,stoop_lift,c_yOXufO5wg,15.5,24.5,,side,
+kOQua7hlDOM_s1,stoop_lift,kOQua7hlDOM,294.0,322.0,,side,
+qL9A_EGaHUU_s1,stoop_lift,qL9A_EGaHUU,1.0,5.8,,side,improper lifting
+qL9A_EGaHUU_s2,stoop_lift,qL9A_EGaHUU,9.3,13.5,,side,improper lifting
+ZzDLimwl0tM_s1,stoop_lift,ZzDLimwl0tM,69.5,73.5,,front,do not bend at the waist demo
+VwC2FCXrBuw_s1,stoop_lift,VwC2FCXrBuw,281.0,330.0,,front,picks up shoes
+P1-1_1,no_lift,P1-1,2.0,8.0,,front,stand
+P1-1_2,good_squat,P1-1,37.3,53.2,,front,5 reps
+P1-1_3,bad_squat,P1-1,55.5,71.0,,front,lean; 5 reps
+P1-1_4,bad_squat,P1-1,71.9,87.2,,front,round; 5 reps
+P1-1_5,bad_squat,P1-1,87.7,103.5,,front,heel; 5 reps
+P1-1_6,squat_lift,P1-1,110.8,114.0,,front,deep squat; pick up
+P1-1_7,squat_lift,P1-1,115.3,118.8,,front,deep squat; down and up with load
+P1-1_8,squat_lift,P1-1,120.9,123.5,,front,deep squat; pick up
+P1-1_9,squat_lift,P1-1,124.2,127.1,,front,deep squat; put down
+P1-1_10,squat_lift,P1-1,127.7,130.3,,front,deep squat; pick up
+P1-1_11,squat_lift,P1-1,133.2,136.0,,front,deep squat; pick up
+P1-1_12,stoop_lift,P1-1,139.5,172.4,,front,5 lifts; pick up and put down
+P1-1_13,no_lift,P1-1,173.0,181.5,,front,stand and walk
+P1-2_1,good_squat,P1-2,6.3,22.0,,side,5 reps
+P1-2_2,bad_squat,P1-2,22.7,38.1,,side,lean; 5 reps
+P1-2_3,bad_squat,P1-2,39.0,53.9,,side,round; 5 reps
+P1-2_4,bad_squat,P1-2,55.2,71.6,,side,heel; 5 reps
+P1-2_5,squat_lift,P1-2,78.9,81.5,,side,deep squat; pick up
+P1-2_6,squat_lift,P1-2,83.1,85.8,,side,deep squat; pick up
+P1-2_7,squat_lift,P1-2,88.5,90.9,,side,deep squat; pick up
+P1-2_8,squat_lift,P1-2,93.0,95.4,,side,deep squat; pick up
+P1-2_9,squat_lift,P1-2,98.2,100.6,,side,deep squat; pick up
+P1-2_10,stoop_lift,P1-2,103.4,126.3,,side,5 lifts; pick up and put down
+P1-2_11,no_lift,P1-2,130.0,139.5,,side,walk and stand
+P1-3_1,good_squat,P1-3,7.5,22.3,,side/oblique,5 reps
+P1-3_2,bad_squat,P1-3,23.7,37.2,,side/oblique,lean; 5 reps
+P1-3_3,bad_squat,P1-3,38.3,50.9,,side/oblique,round; 5 reps
+P1-3_4,bad_squat,P1-3,51.8,66.8,,side/oblique,heel; 5 reps
+P1-3_5,squat_lift,P1-3,74.8,77.1,,side/oblique,deep squat; pick up
+P1-3_6,squat_lift,P1-3,79.0,81.2,,side/oblique,deep squat; down and up with load
+P1-3_7,squat_lift,P1-3,82.9,85.3,,side/oblique,deep squat; pick up
+P1-3_8,squat_lift,P1-3,87.5,90.0,,side/oblique,deep squat; pick up
+P1-3_9,squat_lift,P1-3,92.9,95.3,,side/oblique,deep squat; pick up
+P1-3_10,stoop_lift,P1-3,97.9,121.0,,side/oblique,5 lifts; pick up and put down
+P1-3_11,no_lift,P1-3,131.5,149.0,,side/oblique,stand and walk
