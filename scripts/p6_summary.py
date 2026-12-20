@@ -76,8 +76,8 @@ def confusion(n):
 def steps():
     # macro-f1 and bad_squat recall after each adopted change
     runs = [("s0_mlp_raw_source_5seeds", "baseline\nMLP raw"), ("s2_mlp_raw_std", "+ std"),
-            ("s2_mlp_angle_vel_std", "+ angle,\nvelocity"), ("s5_gru_ref", "+ norm,\nGRU"),
-            ("s5_gru_mirror", "+ mirror"), ("s6_gru_mirror_seq60", "2 s\nwindow"),
+            ("s2_mlp_angle_vel_std", "+ angle,\nvelocity"), ("s3_mlp_norm_angle_vel", "+ norm\ncoords"),
+            ("s5_gru_ref", "GRU"), ("s5_gru_mirror", "+ mirror"), ("s6_gru_mirror_seq60", "2 s\nwindow"),
             ("s8_gru_mirror_seq60_own", "+ own\nvideos")]
     r = [load(n) for n, _ in runs]
     x = np.arange(len(runs))
