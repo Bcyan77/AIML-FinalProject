@@ -36,6 +36,9 @@ python scripts/p7_test.py --ckpt checkpoints/final.pth --name test_final
 
 # 6. demo: writes the prediction and the skeleton on the video, saved as data/output/<name>_pred.mp4
 python scripts/p4_predict.py --video <video file> --segments data/demo_segments.csv
+
+# 7. 3d viewer: plays a keypoint file with the predicted class, open http://localhost:8080
+python scripts/p8_view.py --npz data/test_keypoints/stoop_lift/13_11.npz
 ```
 
 The original videos are not in the repo. Step 1 only makes the keypoint files that are missing. It downloads the public videos listed in `data/sources.csv` and cuts them by `data/segments.csv`. My own recordings (`P1-*`) have no source video here, so their keypoint files cannot be made again. Do not delete them.
@@ -43,6 +46,8 @@ The original videos are not in the repo. Step 1 only makes the keypoint files th
 The 1D-CNN runs (`s3_cnn_*`) give slightly different numbers on each GPU run. The other runs give the same result with the same seed.
 
 In step 6, `--segments` is the table of true labels per section. With it the true label is also written on the video, without it only the prediction. `--start` and `--end` (seconds) select a part of the video.
+
+Step 7 needs only the files in the repo. It prints the prediction of each 2 s window and then plays the keypoints in a loop until Ctrl+C. The class shown above the skeleton is the prediction of the last window that has ended. `data/test_keypoints/` has one file per test section, in a folder named after the true class. The provided viewer code prints port 4242, but the page is at the address in the viser box (8080, or the next free port).
 
 The numbers of the provided code (`p2_create_dataset.py`, `p3_train_mlp.py`) in the report were measured with the 59 public clips only, before the `P1-*` keypoints were added.
 
