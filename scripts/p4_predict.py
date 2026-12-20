@@ -1,4 +1,4 @@
-# predict one video with the final model and write the prediction on the video
+# predict one video with the final model and write the prediction and the skeleton on the video
 # python scripts/p4_predict.py --video data/test_videos/15.MOV --end 211 --segments data/demo_segments.csv
 
 from pathlib import Path
@@ -21,6 +21,9 @@ from infer import load_model, load_motion, predict
 FPS = 30
 COLORS = {"bad_squat": (60, 60, 230), "good_squat": (80, 180, 60), "no_lift": (150, 150, 150),
           "squat_lift": (220, 140, 40), "stoop_lift": (40, 160, 240)}  # bgr
+# body joints of mediapipe pose (no face, no fingers)
+EDGES = [(11, 12), (11, 13), (13, 15), (12, 14), (14, 16), (11, 23), (12, 24), (23, 24),
+         (23, 25), (25, 27), (27, 29), (29, 31), (24, 26), (26, 28), (28, 30), (30, 32)]
 
 
 def prepare(video, start, end, name):
@@ -39,6 +42,40 @@ def prepare(video, start, end, name):
         p1.pose_model.reset()
         p1.extract_3d_keypoints(str(clip), str(npz.parent), name)
     return clip, npz
+
+
+def image_points(clip, name):
+    # 2d landmarks of every frame, only for drawing (the keypoint file has the 3d ones)
+    out = ROOT / "data" / "output" / f"{name}_2d.npy"
+    if not out.exists():
+        import p1_create_raw_keypoints as p1
+        p1.pose_model.reset()
+        cap = cv2.VideoCapture(str(clip))
+        pts = []
+        while True:
+            ok, frame = cap.read()
+            if not ok:
+                break
+            res = p1.pose_model.process(cv2.cvtColor(frame, cv2.COLOR_BGR2RGB))
+            lm = res.pose_landmarks.landmark if res.pose_landmarks else []
+            pts.append([[p.x, p.y, p.visibility] for p in lm] or np.full((33, 3), np.nan))
+        cap.release()
+        np.save(out, np.array(pts, np.float32))
+    return np.load(out)
+
+
+def skeleton(frame, pts):
+    if np.isnan(pts[0, 0]):
+        return
+    h, w = frame.shape[:2]
+    t = max(2, int(3 * h / 720))
+    xy = (pts[:, :2] * (w, h)).astype(int).tolist()
+    for a, b in EDGES:
+        if min(pts[a, 2], pts[b, 2]) > 0.5:
+            cv2.line(frame, tuple(xy[a]), tuple(xy[b]), (255, 255, 255), t, cv2.LINE_AA)
+    for k in range(11, 33):
+        if pts[k, 2] > 0.5:
+            cv2.circle(frame, tuple(xy[k]), t + 1, (0, 200, 255), -1, cv2.LINE_AA)
 
 
 def frame_predictions(n_frames, frames, starts, seq):
@@ -111,6 +148,7 @@ def main():
     clip, npz = prepare(ROOT / args.video, args.start, args.end, name)
     motion, frames = load_motion(npz)
     starts, prob = predict(motion, model, ck, device)
+    pts = image_points(clip, name)
 
     cap = cv2.VideoCapture(str(clip))
     n = int(cap.get(cv2.CAP_PROP_FRAME_COUNT))
@@ -126,6 +164,7 @@ def main():
         if not ok:
             break
         q = prob[shown[i]] if shown[i] >= 0 else None
+        skeleton(frame, pts[i])
         vw.write(draw(frame, classes, q, truth[i], args.start + i / FPS))
     vw.release()
     cap.release()
